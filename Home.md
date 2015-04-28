@@ -12,6 +12,8 @@ The new subtheme will be placed in to the /sites/all/themes/ directory, it will 
 * Download the zip file
 * Re-name the folder from 'radix-kit-nuboot-master' to your new theme name
 * Update the .info file to also use your new theme name
+* Place your theme into the sites/all/themes directory
+* Navigate to the Appearance admin page, click 'Set Default' on your theme. Your theme will inherit the bootstrap/radix/nuboot_radix styles. Any styles you put in your theme will override the others.
 
 ## Colorizer
 If you are going to use colorizer, the admin theme NEEDS to be the same as the default theme. You can edit the colorizer.css file itself or use the interface to change colors. These styles will trump all other styles in the theme.
